@@ -123,7 +123,7 @@
 
     /* HERO SECTION */
     .first {
-      background-image: url(../images/microsoft.jpg);
+      background-image: url(./images/microsoft.jpg);
       background-size: cover;
       
       background-position: center;
@@ -209,7 +209,7 @@
 
     /* THIRD SECTION */
     .third {
-      background-image: url("../images/organise.jpg");
+      background-image: url("./images/organise.jpg");
       background-size: cover;
       background-position: center;
       color: #fff;
